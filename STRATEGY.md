@@ -22,3 +22,5 @@ node main.ts
 ```
 
 `main.ts` (Node/TypeScript, no dependencies) creates `/output` if needed and writes the one sentence, plus a trailing newline, to `/output/entry.txt`.
+
+Validated locally before submission.
